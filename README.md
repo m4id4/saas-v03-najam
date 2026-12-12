@@ -11,3 +11,7 @@ Web aplikacija izrađena u Pythonu i Streamlitu za obračun cijene najma opreme 
 ### 2. Granični slučaj (ispod granice popusta)
 * **Ulazni podaci:** Broj dana = 2 dana, Cijena po danu = 40.00 KM
 * **Očekivani rezultat:** 80.00 KM (bez popusta jer je najam kraći od 3 dana)
+* 
+### 3. Nevažeći unos (provjera greške)
+* **Ulazni podaci:** Broj dana = 0 dana (ili manje od 0), Cijena po danu = 40.00 KM
+* **Očekivani rezultat:** Aplikacija blokira obračun i prikazuje poruku o grešci da vrijednosti moraju biti veće od 0.
