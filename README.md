@@ -6,8 +6,7 @@ Web aplikacija izrađena u Pythonu i Streamlitu za obračun cijene najma opreme,
 Množi se broj dana cijenom po danu. Za 3 ili više dana ukupna cijena se umanjuje za 10%.
 
 ## Baza podataka (Supabase)
-Aplikacija koristi tabelu `public.obracuni` (struktura je definisana u `schema.sql`). 
-Ulazni parametri (`dani`, `cijena`) i rezultat (`ukupno`) spremaju se u `jsonb` kolone uz oznaku varijante `V03` i vremensku oznaku `created_at`. Aplikacija učitava i prikazuje posljednjih 20 spremljenih obračuna.
+Aplikacija koristi tabelu `public.obracuni` (struktura je definisana u `schema.sql`). Aplikacija učitava i prikazuje posljednjih 20 spremljenih obračuna.
 
 ## Testni primjeri
 
