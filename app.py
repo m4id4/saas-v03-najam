@@ -11,7 +11,7 @@ def init_connection():
 
 db = init_connection()
 
-st.title("🛠️ Najam opreme")
+st.title("Najam opreme")
 st.subheader("Šifra varijante: V03")
 st.write("Unesite broj dana i cijenu najma po danu. Za 3 ili više dana ostvarujete 10% popusta.")
 
@@ -61,7 +61,7 @@ if st.session_state.zadnji_obracun is not None:
     st.success(f"Ukupna cijena za platiti: **{rez['ukupno']:.2f} KM**")
     st.info(rez["detalji"])
 
-    if st.button("💾 Sačuvaj obračun u bazu"):
+    if st.button("Sačuvaj obračun u bazu"):
         try:
             db.table("obracuni").insert({
                 "varijanta": "V03",
@@ -75,7 +75,7 @@ if st.session_state.zadnji_obracun is not None:
 
 st.divider()
 
-st.subheader("📋 Historija obračuna (zadnjih 20)")
+st.subheader("Historija obračuna (zadnjih 20)")
 try:
     odgovor = (
         db.table("obracuni")
