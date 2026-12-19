@@ -21,4 +21,4 @@ Ulazni parametri (`dani`, `cijena`) i rezultat (`ukupno`) spremaju se u `jsonb` 
 
 3. **Nevažeći unos:**
    * **Ulazni podaci:** Broj dana = `0` ili Cijena = `0`
-   * **Očekivani rezultat:** Aplikacija prikazuje poruku o grešci, gumb za spremanje se ne prikazuje i novi zapis se ne upisuje u bazu.
+   * **Očekivani rezultat:** Aplikacija prikazuje poruku o grešci, dugme za spremanje se ne prikazuje i novi zapis se ne upisuje u bazu.
